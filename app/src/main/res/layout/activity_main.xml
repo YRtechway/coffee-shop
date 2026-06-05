@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView  xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#FDFBF7">
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#FDFBF7">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="COFFEE SHOP"
+        android:layout_gravity="center_horizontal"
+        android:textColor="#2B2520"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="NAME"
+        android:textColor="#888888"/>
+
+    <EditText
+        android:id="@+id/etName"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="Your Name"
+        android:textColorHint="#A0958D"
+        android:textColor="#2B2520"
+        android:layout_marginBottom="24dp"
+        android:paddingHorizontal="16dp"
+        android:background="@android:drawable/edit_text"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Number of coffee"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="10dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="30dp">
+
+        <Button
+            android:id="@+id/btnMinus"
+            android:layout_width="60dp"
+            android:layout_height="wrap_content"
+            android:text="-"
+            android:backgroundTint="#4A2C11"
+            android:textColor="#FFFFFF"/>
+
+        <TextView
+            android:id="@+id/tvQuantity"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1"
+            android:textColor="#2B2520"
+            android:textSize="18sp"
+            android:layout_marginHorizontal="40dp"/>
+
+        <Button
+            android:id="@+id/btnPlus"
+            android:layout_width="60dp"
+            android:layout_height="wrap_content"
+            android:text="+"
+            android:backgroundTint="#4A2C11"
+            android:textColor="#FFFFFF"/>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Toppings"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:layout_marginBottom="10dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_marginBottom="32dp"
+        android:background="?android:attr/selectableItemBackground">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Add-ons / Snacks"
+            android:textColor="#4A2C11"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:layout_marginBottom="12dp" />
+
+
+
+        <CheckBox android:id="@+id/cbSnacks" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Snacks" android:textColor="#2B2520" android:buttonTint="#C18C5D"  android:layout_marginBottom="8dp"/>
+    <CheckBox android:id="@+id/cbPancake" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pancake" android:textColor="#2B2520" android:buttonTint="#C18C5D"  android:layout_marginBottom="8dp"/>
+    <CheckBox android:id="@+id/cbCookies" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Cookies" android:textColor="#2B2520" android:buttonTint="#C18C5D"  android:layout_marginBottom="8dp"/>
+    <CheckBox android:id="@+id/cbBread" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bread" android:textColor="#2B2520" android:layout_marginBottom="8dp" android:buttonTint="#C18C5D"/>
+
+
+    </LinearLayout>
+    <Button
+        android:id="@+id/btnPlaceOrder"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:text="PLACE ORDER"
+        android:backgroundTint="#4A2C11"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnViewOrders"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:text="VIEW PAST ORDERS"
+        android:backgroundTint="#EFEBE9"
+        android:textColor="#4A2C11"
+        android:layout_marginTop="10dp"
+        android:textStyle="bold"/>
+</LinearLayout>
+</ScrollView>

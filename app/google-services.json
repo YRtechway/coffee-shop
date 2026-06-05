@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "824620383194",
+    "project_id": "coffee-shop-3dfa1",
+    "storage_bucket": "coffee-shop-3dfa1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:824620383194:android:4c7dd67ce29c79ca4f9ee3",
+        "android_client_info": {
+          "package_name": "com.example.coffeeshop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoqw6YluH0Mk0JT955j44LYtxN76nfLu4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
